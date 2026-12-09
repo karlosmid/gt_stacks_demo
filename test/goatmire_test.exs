@@ -3,6 +3,6 @@ defmodule GoatmireTest do
   doctest Goatmire
 
   test "greets a goat by name" do
-    assert Goatmire.greet("Gunnar") == "Hello, Gunnar!"
+    assert Goatmire.greet("Gunnar") == "Beeeee, too Gunnar!"
   end
 end
