@@ -13,4 +13,5 @@ defmodule Goatmire do
 
   """
   def greet(name), do: "Beeeee, too #{name}!"
+
 end
