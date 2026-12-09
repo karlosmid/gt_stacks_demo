@@ -9,8 +9,8 @@ defmodule Goatmire do
   ## Examples
 
       iex> Goatmire.greet("Gunnar")
-      "Meeeee, too Gunnar!"
+      "Beeeee, too Gunnar!"
 
   """
-  def greet(name), do: "Meeeee, too #{name}!"
+  def greet(name), do: "Beeeee, too #{name}!"
 end
